@@ -1,3 +1,3 @@
 - 👋 Hi, I’m @SamMans
 - 👀 I’m interested in AI for Healthcare & Health Data Science, Probabilistic Modeling, and Computer Science
-- 📫 How to reach me : samermansour1994@gmail.com / samer.ahmed@phc.ox.ac.uk / sama11@leicester.ac.uk
+- 📫 How to reach me : samermansour1994@gmail.com / samer.ahmed@phc.ox.ac.uk
